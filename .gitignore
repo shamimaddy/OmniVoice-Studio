@@ -135,6 +135,8 @@ marketing.md
 # SHOULD ship with the repo must be re-negated here (like omnivoice below).
 .claude/skills/*/
 !.claude/skills/omnivoice/
+!.claude/skills/seedance-2-5-skill/
+!.claude/skills/universal-video-prompt-skill/
 
 playwright-report/
 .last-run.json
